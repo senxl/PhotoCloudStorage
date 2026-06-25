@@ -1,0 +1,6 @@
+{
+  "name": "相册网盘",
+  "description": "一个功能齐全、速度极快的个人相册网盘，支持原图批量上传、缩略图快速浏览、原图批量下载以及安全的账户密码管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
